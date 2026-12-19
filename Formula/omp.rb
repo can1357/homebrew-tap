@@ -1,36 +1,36 @@
 class Omp < Formula
   desc "Coding agent with the IDE wired in"
   homepage "https://omp.sh"
-  version "19.8.3"
+  version "19.8.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://build.stencil.so/d/omp/20261219-045918-15fa4ca/omp-darwin-arm64",
+      url "https://build.stencil.so/d/omp/20261219-072147-8894f6f/omp-darwin-arm64",
           using: :nounzip
-      mirror "https://github.com/can1357/oh-my-pi/releases/download/v19.8.3/omp-darwin-arm64"
-      sha256 "50354d1121e3ee41b79b9144f11917e7449c6325a7b8aa614c7ee14a59365815"
+      mirror "https://github.com/can1357/oh-my-pi/releases/download/v19.8.4/omp-darwin-arm64"
+      sha256 "cf46730001de879bbceafdfbd7f1d915bf09ba3be5df55bb8c8eee8b42687bc8"
     end
     on_intel do
-      url "https://build.stencil.so/d/omp/20261219-045918-15fa4ca/omp-darwin-x64",
+      url "https://build.stencil.so/d/omp/20261219-072147-8894f6f/omp-darwin-x64",
           using: :nounzip
-      mirror "https://github.com/can1357/oh-my-pi/releases/download/v19.8.3/omp-darwin-x64"
-      sha256 "c6fe06ecd904989a09a638dc5e57bb610f734afd41d2621039054e04ed65b95d"
+      mirror "https://github.com/can1357/oh-my-pi/releases/download/v19.8.4/omp-darwin-x64"
+      sha256 "021753ec6ba30583866f1c2026594f0779ca9ddc99cf3a88a705e545fd299014"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://build.stencil.so/d/omp/20261219-045918-15fa4ca/omp-linux-arm64",
+      url "https://build.stencil.so/d/omp/20261219-072147-8894f6f/omp-linux-arm64",
           using: :nounzip
-      mirror "https://github.com/can1357/oh-my-pi/releases/download/v19.8.3/omp-linux-arm64"
-      sha256 "a53796a10d6b9396958cbc1c94bac9a6b91153402a1e1cc38158d01743784d9f"
+      mirror "https://github.com/can1357/oh-my-pi/releases/download/v19.8.4/omp-linux-arm64"
+      sha256 "11d822b7dbb90ccd947cd400f9349cbd6bddf622cf1f8f0471cbc07e9744306e"
     end
     on_intel do
-      url "https://build.stencil.so/d/omp/20261219-045918-15fa4ca/omp-linux-x64",
+      url "https://build.stencil.so/d/omp/20261219-072147-8894f6f/omp-linux-x64",
           using: :nounzip
-      mirror "https://github.com/can1357/oh-my-pi/releases/download/v19.8.3/omp-linux-x64"
-      sha256 "9496eb5cf7f6ebea6efb622eba11f492569fbbd7e44094770913f5262278c777"
+      mirror "https://github.com/can1357/oh-my-pi/releases/download/v19.8.4/omp-linux-x64"
+      sha256 "b98d5e0703efd79d47f9fd6ee1249177a2461470297d1c7826a8dbbc0e24161a"
     end
   end
 
